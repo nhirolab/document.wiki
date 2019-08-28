@@ -1,5 +1,5 @@
 Welcome to the document wiki!
-共通メモ
+#共通メモ
 
 ***
 
